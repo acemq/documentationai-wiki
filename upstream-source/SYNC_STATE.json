@@ -1,7 +1,7 @@
 {
   "upstream_repo": "rabbitmq/rabbitmq-website",
-  "last_synced_commit": "ad5908faad67ba615daa3b1f2295b38557c37755",
-  "last_synced_date": "2026-10-19",
+  "last_synced_commit": "61eca38de3f10a775eef06e7dc006c9f1ccd29d4",
+  "last_synced_date": "2026-10-26",
   "docs_path": "upstream-source/docs",
   "sync_workflow": ".github/workflows/sync-upstream.yml"
 }

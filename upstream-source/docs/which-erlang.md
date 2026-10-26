@@ -35,7 +35,7 @@ Erlang 29 is supported starting with RabbitMQ `4.4.0` and `4.3.7`.
 
 ### Erlang 28 Support
 
-Erlang 28 is fully supported starting with RabbitMQ `4.4.0` and `4.3.6`.
+Erlang 28 is fully supported starting with RabbitMQ `4.3.7` and `4.4.0`.
 
 Erlang 28.5 provides support for several Post-Quantum cryptography algorithms.
 
@@ -59,6 +59,35 @@ For RabbitMQ releases that have reached end of life, see [Unsupported Series Com
       <th>Minimum required Erlang/OTP</th>
       <th>Maximum supported Erlang/OTP</th>
       <th>Notes</th>
+    </tr>
+
+    <tr>
+      <td>
+        <ul>
+          <li>4.4.0</li>
+          <li>4.3.7</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>27.0</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>29.x</li>
+        </ul>
+      </td>
+      <td>
+        <ul class="notes">
+          <li>
+            Erlang 29 is now supported by RabbitMQ.
+          </li>
+          <li>
+            Erlang 28.5 provides support for Post-Quantum Cryptography.
+          </li>
+        </ul>
+      </td>
     </tr>
 
     <tr>
